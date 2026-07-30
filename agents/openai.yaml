@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal Response"
+  short_description: "Draft legal responses with escalation safeguards"
+  default_prompt: "Use $legal-response to draft a careful response to this legal inquiry and flag required counsel review."
